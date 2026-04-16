@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир Котиков</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ШАПКА САЙТА -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h2>Мир Котиков</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#breeds">Породы</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#care">Уход</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Добро пожаловать в мир котиков! </h1>
+            <p>Откройте для себя удивительный мир кошек: от милых домашних питомцев до величественных пород</p>
+            <button class="btn" onclick="showMessage()">Погладить котика</button>
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ ПОРОД -->
+    <section id="breeds" class="breeds">
+        <div class="container">
+            <h2>Популярные породы кошек</h2>
+            <div class="breeds-grid">
+                <div class="breed-card">
+                    <img src="короткошерстная.jpg" alt="Британская кошка">
+                    <h3>Британская короткошерстная</h3>
+                    <p>Плюшевые аристократы с независимым характером</p>
+                </div>
+                <div class="breed-card">
+                    <img src="мейн кун.jpeg" alt="Мейн-кун">
+                    <h3>Мейн-кун</h3>
+                    <p>Нежные гиганты с кисточками на ушах</p>
+                </div>
+                <div class="breed-card">
+                    <img src="сфинкс.jpg" alt="Сфинкс">
+                    <h3>Сфинкс</h3>
+                    <p>Экзотические бесшерстные кошки</p>
+                </div>
+                <div class="breed-card">
+                    <img src="сиамская кошка.jpg" alt="Сиамская кошка">
+                    <h3>Сиамская</h3>
+                    <p>Говорливые и преданные красавицы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Галерея </h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="кот в коробке.jfif" alt="Котик в коробке">
+                    <p>Котик в своей любимой коробке</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="кот с мячом.jfif" alt="Играющий котик">
+                    <p>Игра с мячиком</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="спящий кот.jpg" alt="Спящий котик">
+                    <p>Сладкий сон</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="кот исследователь.jpg" alt="Любопытный котик">
+                    <p>Исследователь</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="кот с рыбой.jpg" alt="Котик с рыбкой">
+                    <p>Мечты о рыбке</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="маленький кот.jpg" alt="Котята">
+                    <p>Маленькие непоседы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ УХОДА -->
+    <section id="care" class="care">
+        <div class="container">
+            <h2>Уход за котиками</h2>
+            <div class="care-content">
+                <div class="care-text">
+                    <h3>Полезные советы для владельцев</h3>
+                    <ul>
+                        <li>🐟 Правильное питание - залог здоровья</li>
+                        <li>💧 Всегда свежая вода</li>
+                        <li>🧹 Регулярный уход за шерстью</li>
+                        <li>🏥 Плановые визиты к ветеринару</li>
+                        <li>🎮 Игры и физическая активность</li>
+                        <li>💕 Любовь и внимание</li>
+                    </ul>
+                </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ САЙТА -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Сделано Сидоровым Егором</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
